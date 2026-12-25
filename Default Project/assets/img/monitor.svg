@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Monitor rasmi">
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c4a6e"/><stop offset=".5" stop-color="#1e1b4b"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <linearGradient id="stand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#94a3b8"/><stop offset="1" stop-color="#475569"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity=".45"/></filter>
+  </defs>
+  <g filter="url(#sh)">
+    <!-- stand base -->
+    <ellipse cx="200" cy="232" rx="74" ry="10" fill="#334155" stroke="#64748b"/>
+    <path d="M186 196h28l8 30h-44z" fill="url(#stand)"/>
+    <!-- bezel -->
+    <rect x="34" y="26" width="332" height="180" rx="10" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+    <!-- screen -->
+    <rect x="42" y="34" width="316" height="156" rx="4" fill="url(#screen)"/>
+    <!-- subtle grid on screen -->
+    <g stroke="#38bdf8" stroke-opacity=".12" stroke-width="1">
+      <path d="M42 70h316M42 106h316M42 142h316M100 34v156M158 34v156M216 34v156M274 34v156"/>
+    </g>
+    <!-- chart / UI on screen -->
+    <path d="M58 158 C92 150 100 112 134 118 S178 76 214 88 S266 54 342 62" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M58 158 C92 150 100 112 134 118 S178 76 214 88 S266 54 342 62 L342 182 L58 182 Z" fill="url(#wave)" opacity=".12"/>
+    <circle cx="214" cy="88" r="5" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2"/>
+    <text x="60" y="58" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#7dd3fc">27" QHD · 144 Hz</text>
+    <rect x="60" y="66" width="84" height="5" rx="2" fill="#38bdf8" opacity=".5"/>
+    <rect x="60" y="76" width="56" height="5" rx="2" fill="#818cf8" opacity=".4"/>
+    <!-- power LED -->
+    <circle cx="200" cy="200" r="2.5" fill="#34d399"/>
+  </g>
+</svg>

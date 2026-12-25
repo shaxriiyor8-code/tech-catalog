@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Sovutish tizimi rasmi">
+  <defs>
+    <linearGradient id="fin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cbd5e1"/><stop offset=".5" stop-color="#94a3b8"/><stop offset="1" stop-color="#64748b"/></linearGradient>
+    <linearGradient id="pipe" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#475569"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity=".45"/></filter>
+  </defs>
+  <g filter="url(#sh)">
+    <!-- heat pipes -->
+    <g stroke="url(#pipe)" stroke-width="7" stroke-linecap="round" fill="none">
+      <path d="M150 196 C132 168 132 84 154 54"/>
+      <path d="M176 196 C160 168 160 84 180 54"/>
+      <path d="M224 196 C240 168 240 84 220 54"/>
+      <path d="M250 196 C268 168 268 84 246 54"/>
+    </g>
+    <!-- aluminium fins -->
+    <g fill="url(#fin)" stroke="#475569" stroke-width="1">
+      <rect x="116" y="52" width="168" height="8" rx="2"/><rect x="116" y="65" width="168" height="8" rx="2"/>
+      <rect x="116" y="78" width="168" height="8" rx="2"/><rect x="116" y="91" width="168" height="8" rx="2"/>
+      <rect x="116" y="104" width="168" height="8" rx="2"/><rect x="116" y="117" width="168" height="8" rx="2"/>
+      <rect x="116" y="130" width="168" height="8" rx="2"/><rect x="116" y="143" width="168" height="8" rx="2"/>
+      <rect x="116" y="156" width="168" height="8" rx="2"/>
+    </g>
+    <!-- front fan housing -->
+    <circle cx="200" cy="112" r="50" fill="#0f172a" stroke="#64748b" stroke-width="3"/>
+    <circle cx="200" cy="112" r="44" fill="#1e293b"/>
+    <g fill="#334155" opacity=".9">
+      <path d="M200 112c9-18 22-28 32-23-2 12-14 21-32 23z"/>
+      <path d="M200 112c18 9 28 22 23 32-12-2-21-14-23-32z"/>
+      <path d="M200 112c-9 18-22 28-32 23 2-12 14-21 32-23z"/>
+      <path d="M200 112c-18-9-28-22-23-32 12 2 21 14 23 32z"/>
+    </g>
+    <circle cx="200" cy="112" r="14" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+    <circle cx="200" cy="112" r="5" fill="#38bdf8"/>
+    <!-- copper cold plate -->
+    <rect x="138" y="186" width="124" height="22" rx="4" fill="url(#base)" stroke="#94a3b8"/>
+    <rect x="148" y="190" width="104" height="6" rx="2" fill="url(#pipe)"/>
+    <text x="200" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" letter-spacing="1" fill="#94a3b8">ISSIQLIKNI TARQATISH</text>
+  </g>
+</svg>

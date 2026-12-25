@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Operativ xotira (RAM) rasmi">
+  <defs>
+    <linearGradient id="pcb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#164e63"/><stop offset="1" stop-color="#0b2b3d"/></linearGradient>
+    <linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#475569"/><stop offset=".5" stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe18a"/><stop offset="1" stop-color="#c68b2c"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity=".45"/></filter>
+  </defs>
+  <g filter="url(#sh)" transform="rotate(-6 200 130)">
+    <!-- PCB -->
+    <rect x="28" y="82" width="344" height="96" rx="7" fill="url(#pcb)" stroke="#22d3ee" stroke-opacity=".4" stroke-width="1.5"/>
+    <!-- notch -->
+    <path d="M184 178v-12a8 8 0 0 1 8-8h16a8 8 0 0 1 8 8v12z" fill="#080d18"/>
+    <!-- gold edge connector -->
+    <g fill="url(#gold)">
+      <rect x="40" y="178" width="7" height="17" rx="1"/><rect x="52" y="178" width="7" height="17" rx="1"/><rect x="64" y="178" width="7" height="17" rx="1"/><rect x="76" y="178" width="7" height="17" rx="1"/><rect x="88" y="178" width="7" height="17" rx="1"/><rect x="100" y="178" width="7" height="17" rx="1"/><rect x="112" y="178" width="7" height="17" rx="1"/><rect x="124" y="178" width="7" height="17" rx="1"/><rect x="136" y="178" width="7" height="17" rx="1"/><rect x="148" y="178" width="7" height="17" rx="1"/><rect x="160" y="178" width="7" height="17" rx="1"/><rect x="172" y="178" width="7" height="17" rx="1"/>
+      <rect x="220" y="178" width="7" height="17" rx="1"/><rect x="232" y="178" width="7" height="17" rx="1"/><rect x="244" y="178" width="7" height="17" rx="1"/><rect x="256" y="178" width="7" height="17" rx="1"/><rect x="268" y="178" width="7" height="17" rx="1"/><rect x="280" y="178" width="7" height="17" rx="1"/><rect x="292" y="178" width="7" height="17" rx="1"/><rect x="304" y="178" width="7" height="17" rx="1"/><rect x="316" y="178" width="7" height="17" rx="1"/><rect x="328" y="178" width="7" height="17" rx="1"/><rect x="340" y="178" width="7" height="17" rx="1"/><rect x="352" y="178" width="7" height="17" rx="1"/>
+    </g>
+    <!-- heat spreader -->
+    <rect x="34" y="88" width="332" height="76" rx="6" fill="url(#hs)" stroke="#64748b" stroke-width="1.5"/>
+    <!-- fins / design lines -->
+    <g stroke="#38bdf8" stroke-opacity=".35" stroke-width="1.5">
+      <path d="M46 98h24l10 56H56zM86 98h24l10 56H96zM126 98h24l10 56h-34zM166 98h24l10 56h-34zM206 98h24l10 56h-34zM246 98h24l10 56h-34zM286 98h24l10 56h-34zM326 98h24l10 56h-34z"/>
+    </g>
+    <!-- memory chips glimpsed -->
+    <g fill="#0f172a" stroke="#334155">
+      <rect x="48" y="106" width="30" height="40" rx="2"/><rect x="88" y="106" width="30" height="40" rx="2"/><rect x="128" y="106" width="30" height="40" rx="2"/><rect x="168" y="106" width="30" height="40" rx="2"/><rect x="208" y="106" width="30" height="40" rx="2"/><rect x="248" y="106" width="30" height="40" rx="2"/><rect x="288" y="106" width="30" height="40" rx="2"/><rect x="328" y="106" width="30" height="40" rx="2"/>
+    </g>
+    <!-- label -->
+    <rect x="120" y="112" width="160" height="28" rx="4" fill="#0b1220" stroke="#38bdf8" stroke-opacity=".6"/>
+    <text x="200" y="130" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#38bdf8">DDR5 · 32GB</text>
+    <text x="200" y="156" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" letter-spacing="2" fill="#94a3b8">5600 MT/s · CL36</text>
+  </g>
+</svg>

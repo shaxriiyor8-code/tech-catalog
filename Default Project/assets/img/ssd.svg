@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="SSD (M.2 NVMe) rasmi">
+  <defs>
+    <linearGradient id="pcb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f3d3e"/><stop offset="1" stop-color="#08252a"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#c78b2b"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity=".45"/></filter>
+  </defs>
+  <g filter="url(#sh)" transform="rotate(-8 200 130)">
+    <!-- M.2 2280 stick -->
+    <rect x="30" y="98" width="340" height="64" rx="6" fill="url(#pcb)" stroke="#2dd4bf" stroke-opacity=".5" stroke-width="1.5"/>
+    <!-- mounting notch on left -->
+    <path d="M30 126h12a6 6 0 0 0 6-6v-4" fill="none" stroke="#2dd4bf" stroke-opacity=".5" stroke-width="1.5"/>
+    <circle cx="44" cy="130" r="5" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+    <!-- gold connector fingers right -->
+    <g fill="url(#gold)">
+      <rect x="318" y="106" width="6" height="16" rx="1"/><rect x="328" y="106" width="6" height="16" rx="1"/><rect x="338" y="106" width="6" height="16" rx="1"/><rect x="348" y="106" width="6" height="16" rx="1"/>
+      <rect x="318" y="138" width="6" height="16" rx="1"/><rect x="328" y="138" width="6" height="16" rx="1"/><rect x="338" y="138" width="6" height="16" rx="1"/><rect x="348" y="138" width="6" height="16" rx="1"/>
+    </g>
+    <!-- controller chip -->
+    <rect x="62" y="106" width="48" height="48" rx="3" fill="#111827" stroke="#475569"/>
+    <text x="86" y="134" text-anchor="middle" font-family="Consolas, monospace" font-size="8" font-weight="700" fill="#38bdf8">NVMe</text>
+    <!-- DRAM cache -->
+    <rect x="122" y="112" width="32" height="36" rx="2" fill="#111827" stroke="#475569"/>
+    <!-- NAND chips -->
+    <g fill="#111827" stroke="#475569">
+      <rect x="168" y="106" width="42" height="24" rx="2"/><rect x="168" y="132" width="42" height="24" rx="2"/>
+      <rect x="218" y="106" width="42" height="24" rx="2"/><rect x="218" y="132" width="42" height="24" rx="2"/>
+      <rect x="268" y="106" width="40" height="24" rx="2"/><rect x="268" y="132" width="40" height="24" rx="2"/>
+    </g>
+    <!-- traces -->
+    <g stroke="#2dd4bf" stroke-opacity=".45" stroke-width="1" fill="none">
+      <path d="M110 114h58M110 146h58M210 118h8M210 144h8M260 118h8M260 144h8M308 118h10M308 144h10"/>
+    </g>
+    <!-- label sticker -->
+    <rect x="164" y="84" width="132" height="20" rx="3" fill="#0b1220" stroke="#38bdf8" stroke-opacity=".7"/>
+    <text x="230" y="98" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#38bdf8">SSD 1TB · PCIe 4.0</text>
+    <text x="230" y="180" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" letter-spacing="1" fill="#94a3b8">7000 MB/s · M.2 2280</text>
+  </g>
+</svg>

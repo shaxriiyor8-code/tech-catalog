@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Videokarta (GPU) rasmi">
+  <defs>
+    <linearGradient id="shroud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="fan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#475569"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity=".45"/></filter>
+  </defs>
+  <g filter="url(#sh)">
+    <!-- rear bracket -->
+    <rect x="26" y="56" width="16" height="140" rx="2" fill="#cbd5e1" stroke="#64748b"/>
+    <rect x="30" y="70" width="18" height="10" rx="2" fill="#475569"/><rect x="30" y="88" width="18" height="10" rx="2" fill="#475569"/>
+    <rect x="30" y="118" width="18" height="28" rx="2" fill="#334155"/><rect x="30" y="152" width="18" height="28" rx="2" fill="#334155"/>
+    <!-- card body -->
+    <rect x="42" y="54" width="324" height="132" rx="10" fill="url(#shroud)" stroke="#64748b" stroke-width="1.5"/>
+    <!-- top accent strip -->
+    <rect x="52" y="58" width="304" height="6" rx="3" fill="url(#accent)"/>
+    <text x="204" y="82" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="800" letter-spacing="2" fill="#e2e8f0">GRAPHICS PROCESSOR · 8GB GDDR6</text>
+    <!-- fans -->
+    <g>
+      <circle cx="126" cy="140" r="42" fill="#0b1220" stroke="#475569" stroke-width="3"/>
+      <circle cx="126" cy="140" r="36" fill="url(#fan)"/>
+      <g fill="#0f172a" opacity=".85">
+        <path d="M126 140c8-16 20-24 28-20-2 10-12 18-28 20z"/>
+        <path d="M126 140c16 8 24 20 20 28-10-2-18-12-20-28z"/>
+        <path d="M126 140c-8 16-20 24-28 20 2-10 12-18 28-20z"/>
+        <path d="M126 140c-16-8-24-20-20-28 10 2 18 12 20 28z"/>
+      </g>
+      <circle cx="126" cy="140" r="11" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+      <circle cx="126" cy="140" r="4" fill="#38bdf8"/>
+    </g>
+    <g>
+      <circle cx="276" cy="140" r="42" fill="#0b1220" stroke="#475569" stroke-width="3"/>
+      <circle cx="276" cy="140" r="36" fill="url(#fan)"/>
+      <g fill="#0f172a" opacity=".85">
+        <path d="M276 140c8-16 20-24 28-20-2 10-12 18-28 20z"/>
+        <path d="M276 140c16 8 24 20 20 28-10-2-18-12-20-28z"/>
+        <path d="M276 140c-8 16-20 24-28 20 2-10 12-18 28-20z"/>
+        <path d="M276 140c-16-8-24-20-20-28 10 2 18 12 20 28z"/>
+      </g>
+      <circle cx="276" cy="140" r="11" fill="#1e293b" stroke="#818cf8" stroke-width="2"/>
+      <circle cx="276" cy="140" r="4" fill="#818cf8"/>
+    </g>
+    <!-- PCIe connector -->
+    <rect x="86" y="186" width="224" height="14" rx="2" fill="#1e293b" stroke="#475569"/>
+    <rect x="92" y="190" width="70" height="8" fill="#eab308"/>
+    <rect x="176" y="190" width="128" height="8" fill="#eab308"/>
+    <!-- power socket -->
+    <rect x="326" y="66" width="28" height="18" rx="3" fill="#0b1220" stroke="#94a3b8"/>
+    <text x="340" y="194" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" letter-spacing="1" fill="#94a3b8">PCIe x16</text>
+  </g>
+</svg>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="qorong‘i">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kompyuter tizimi qurilmalari, ularning vazifalari va texnik imkoniyatlarini o‘rganuvchi interaktiv elektron katalog">
+  <title>KOMPYUTER TIZIMI — Elektron katalog</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/protsessor.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="oshib-ketish-havola" href="#katalog">Katalogga o‘tish</a>
+
+  <!-- ================= SARLAVHA ================= -->
+  <header class="sayt-sarlavha" id="bosh">
+    <div class="container sarlavha-ich">
+      <a class="brend" href="#bosh" aria-label="Kompyuter tizimi elektron katalogi — bosh sahifa">
+        <span class="brend-belgi" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect x="6" y="6" width="20" height="20" rx="4" stroke="currentColor" stroke-width="2"/>
+            <rect x="11" y="11" width="10" height="10" rx="2" fill="currentColor" opacity=".85"/>
+            <path d="M12 2v4m8-4v4m-8 20v4m8-4v4M2 12h4m-4 8h4m20-8h4m-4 8h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brend-matn">
+          <strong>KOMPYUTER TIZIMI</strong>
+          <small>Elektron katalog</small>
+        </span>
+      </a>
+
+      <nav class="asosiy-menyu" aria-label="Asosiy menyu">
+        <a href="#bosh" class="nav-havola faol">Bosh sahifa</a>
+        <a href="#katalog" class="nav-havola">Katalog</a>
+        <a href="#sxema" class="nav-havola">Qanday ishlaydi?</a>
+        <a href="#atamalar" class="nav-havola">Atamalar</a>
+        <a href="#loyiha" class="nav-havola">Loyiha haqida</a>
+      </nav>
+
+      <div class="sarlavha-harakatlar">
+        <button class="ikon-tugma" id="mavzuTugma" type="button" title="Ko‘rinishni almashtirish" aria-label="Ko‘rinishni almashtirish">
+          <svg class="icon-quyosh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-oy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <button class="ikon-tugma" id="saqlanganlarTugma" type="button" title="Saqlangan qurilmalar" aria-label="Saqlangan qurilmalar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span class="nishon-son" id="saqlanganlarSon" hidden>0</span>
+        </button>
+        <button class="menyu-tugma" id="menyuTugma" type="button" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= BOSH SAHIFA ================= -->
+    <section class="bosh-sahifa">
+      <div class="bosh-nur" aria-hidden="true"></div>
+      <div class="container bosh-tarmoq">
+        <div>
+          <span class="ko‘rsatkich-yorliq"><span class="yorug‘-nuqta"></span> Interaktiv elektron katalog</span>
+          <h1>Kompyuter dunyosini <span class="gradient-matn">kashf eting</span></h1>
+          <p class="bosh-tavsif">
+            Protsessordan korpusgacha — 12 ta asosiy qurilmaning vazifasi, ishlash tamoyili,
+            texnik xususiyatlari va tanlash qoidalarini bir joyda o‘rganing.
+          </p>
+          <div class="bosh-harakatlar">
+            <a href="#katalog" class="tugma tugma-asosiy">Katalogni ko‘rish</a>
+            <button class="tugma tugma-chevron" id="tasodifiyTugma" type="button">Tasodifiy qurilma</button>
+          </div>
+          <div class="statistika">
+            <div class="stat"><strong id="statQurilma">12</strong><span>qurilma</span></div>
+            <div class="stat"><strong id="statParametr">84</strong><span>texnik parametr</span></div>
+            <div class="stat"><strong id="statAtama">18</strong><span>atamalar lug‘atida</span></div>
+          </div>
+        </div>
+
+        <div class="bosh-tasvir" aria-hidden="true">
+          <div class="bosh-karta bosh-karta-asosiy">
+            <img src="assets/img/protsessor.svg" alt="">
+            <span class="bosh-karta-yorliq">Protsessor · Hisoblash markazi</span>
+          </div>
+          <div class="bosh-karta bosh-karta-kichik bosh-karta-1"><img src="assets/img/videokarta.svg" alt=""></div>
+          <div class="bosh-karta bosh-karta-kichik bosh-karta-2"><img src="assets/img/xotira-ram.svg" alt=""></div>
+          <div class="bosh-karta bosh-karta-kichik bosh-karta-3"><img src="assets/img/ssd.svg" alt=""></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MASHHUR QURILMALAR ================= -->
+    <section class="bolim mashhur" id="mashhur">
+      <div class="container">
+        <div class="bolim-boshi">
+          <div>
+            <span class="bolim-kod">01 / Tanlov</span>
+            <h2>Mashhur qurilmalar</h2>
+            <p>Kompyuter yig‘ishda eng ko‘p e’tibor beriladigan asosiy qismlar.</p>
+          </div>
+          <a href="#katalog" class="tugma tugma-chevron tugma-kichik">Barcha 12 ta qurilma</a>
+        </div>
+        <div class="qurilma-tarmoq" id="mashhurQurilmalar"></div>
+      </div>
+    </section>
+
+    <!-- ================= KATALOG ================= -->
+    <section class="bolim katalog" id="katalog">
+      <div class="container">
+        <div class="bolim-boshi">
+          <div>
+            <span class="bolim-kod">02 / Katalog</span>
+            <h2>Qurilmalar ro‘yxati</h2>
+            <p>Qidiruv yoki bo‘lim bo‘yicha saralang. Batafsil ma’lumot uchun tugmani bosing.</p>
+          </div>
+          <span class="natija-son" id="natijaSon" aria-live="polite">12 ta qurilma</span>
+        </div>
+
+        <div class="asboblar">
+          <div class="qidiruv-quti">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="qidiruv" placeholder="Qurilma, vazifa yoki texnik parametr qidiring…" autocomplete="off" aria-label="Qidiruv">
+            <button class="qidiruv-tozalash" id="qidiruvTozalash" type="button" aria-label="Qidiruvni tozalash" hidden>&times;</button>
+          </div>
+          <label class="saralash-quti">
+            <span>Saralash:</span>
+            <select id="saralash" aria-label="Saralash usuli">
+              <option value="katalog">Katalog tartibi</option>
+              <option value="nomi">Nomi bo‘yicha</option>
+              <option value="kategoriya">Bo‘limi bo‘yicha</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="filtrlar" id="kategoriyaFiltrlari" role="group" aria-label="Bo‘lim bo‘yicha filtrlash"></div>
+        <div class="tezkor-filtrlar">
+          <div class="tezkor-chap">
+            <button class="tugma tugma-chevron tugma-kichik" id="faqatSaqlanganlar" type="button" aria-pressed="false">Saqlanganlar</button>
+            <button class="tugma tugma-chevron tugma-kichik" id="tiklashTugma" type="button">Filtrlarni tiklash</button>
+          </div>
+          <span class="maslahat-matn">Maslahat: «NVMe», «sovutish», «klaviatura» yoki «144» deb yozib ko‘ring</span>
+        </div>
+
+        <div class="qurilma-tarmoq" id="qurilmaTarmoq"></div>
+
+        <div class="bosh-natija" id="boshNatija" hidden>
+          <h3>Hech narsa topilmadi</h3>
+          <p>Qidiruv so‘zini o‘zgartiring yoki filtrlarni tiklang.</p>
+          <button class="tugma tugma-asosiy" id="filtrlarniTiklash" type="button">Filtrlarni tiklash</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INTERAKTIV SXEMA ================= -->
+    <section class="bolim sxema" id="sxema">
+      <div class="container">
+        <div class="bolim-boshi">
+          <div>
+            <span class="bolim-kod">03 / Tushuncha</span>
+            <h2>Kompyuter qanday ishlaydi?</h2>
+            <p>To‘rtta asosiy qurilmani bosing yoki ish jarayonini qadam-baqadam kuzating.</p>
+          </div>
+        </div>
+
+        <div class="sxema-tugunlar" id="sxemaTugunlar" role="group" aria-label="Asosiy qurilmalar sxemasi"></div>
+
+        <div class="sxema-panellar">
+          <div class="sxema-xabari" id="sxemaMalumot"></div>
+          <div class="jarayon-paneli">
+            <div class="bosqich-nuqtalar" id="jarayonBosqichlar" role="group" aria-label="Ish bosqichlari"></div>
+            <h3 id="jarayonSarlavha"></h3>
+            <p id="jarayonMatn"></p>
+            <div class="jarayon-harakatlar">
+              <button class="tugma tugma-chevron tugma-kichik" id="jarayonOldingi" type="button">Oldingi</button>
+              <button class="tugma tugma-asosiy tugma-kichik" id="jarayonKeyingi" type="button">Keyingi</button>
+              <button class="tugma tugma-chevron tugma-kichik" id="jarayonBoshidan" type="button">Boshidan</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ATAMALAR LUG‘ATI ================= -->
+    <section class="bolim atamalar" id="atamalar">
+      <div class="container">
+        <div class="bolim-boshi">
+          <div>
+            <span class="bolim-kod">04 / Lug‘at</span>
+            <h2>Atamalar lug‘ati</h2>
+            <p>Texnik atamalarning sodda va tushunarli izohlari.</p>
+          </div>
+          <span class="natija-son" id="atamaSon">18 ta atama</span>
+        </div>
+        <div class="qidiruv-quti atama-qidiruv">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="atamaQidiruv" placeholder="Atama qidiring…" autocomplete="off" aria-label="Atama qidiruv">
+        </div>
+        <div class="atama-royxat" id="atamaRoyxat"></div>
+      </div>
+    </section>
+
+    <!-- ================= LOYIHA HAQIDA ================= -->
+    <section class="bolim loyiha" id="loyiha">
+      <div class="container loyiha-tarmoq">
+        <div>
+          <span class="bolim-kod">05 / Maqsad</span>
+          <h2>Loyiha haqida</h2>
+          <p class="loyiha-matn">
+            Ushbu loyihada kompyuter tizimi qurilmalari va ularning texnik imkoniyatlarini
+            o‘rganuvchi elektron katalog yaratildi. Katalog orqali foydalanuvchilar
+            kompyuterning asosiy qismlari, ularning vazifalari va texnik xususiyatlari
+            bilan tanishishlari mumkin.
+          </p>
+          <p class="loyiha-matn">
+            Maqsad — oddiy referat emas, haqiqiy ishlaydigan elektron katalog yaratish:
+            qidiruv, bo‘lim filtrlari, batafsil ma’lumot oynasi, alohida sahifalar,
+            saqlanganlar, interaktiv sxema va atamalar lug‘ati bilan.
+          </p>
+          <p class="loyiha-matn">
+            Loyiha <strong>faqat HTML, CSS va oddiy JavaScript</strong> yordamida, hech qanday
+            freymvork yoki tashqi kutubxonasiz ishlab chiqildi. Barcha rasmlar mahalliy
+            vektor tasvirlar bo‘lib, internetsiz ishlaydi.
+          </p>
+        </div>
+        <div class="texnologiyalar">
+          <h3>Ishlatilgan texnologiyalar</h3>
+          <div class="tex-ro‘yxat">
+            <div class="tex-band"><span class="tex-nishon html">HTML5</span><span>Sahifa tuzilishi</span></div>
+            <div class="tex-band"><span class="tex-nishon css">CSS3</span><span>Dizayn, mavzu va mobil moslashuv</span></div>
+            <div class="tex-band"><span class="tex-nishon js">JavaScript</span><span>Qidiruv, filtr, modal, sxema lug‘at</span></div>
+            <div class="tex-band"><span class="tex-nishon svg">SVG</span><span>Mahalliy qurilma rasmlari</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PASTKI QISM ================= -->
+  <footer class="sayt-pastki" id="pastki">
+    <div class="container pastki-ich">
+      <div>
+        <strong>KOMPYUTER TIZIMI — ELEKTRON KATALOG</strong>
+        <p>Kompyuter qurilmalari va ularning texnik imkoniyatlarini o‘rganish uchun</p>
+      </div>
+      <a href="#bosh" class="yuqoriga">Yuqoriga ↑</a>
+    </div>
+  </footer>
+
+  <!-- ================= BATAFSIL MA’LUMOT OYNASI ================= -->
+  <div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalSarlavha" hidden>
+    <div class="modal-orqa" data-yopish></div>
+    <div class="modal-deraza">
+      <button class="modal-yopish" type="button" data-yopish aria-label="Oynani yopish">&times;</button>
+      <div class="modal-tana" id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= RASMNI KATTALASHTIRISH OYNASI ================= -->
+  <div class="rasm-oynasi" id="rasmOynasi" role="dialog" aria-modal="true" aria-label="Qurilma rasmi" hidden>
+    <div class="modal-orqa" data-yopish></div>
+    <div class="rasm-oynasi-ich">
+      <button class="modal-yopish" type="button" data-yopish aria-label="Oynani yopish">&times;</button>
+      <img id="rasmOynasiImg" src="assets/img/nomalum.svg" alt="">
+      <p id="rasmOynasiMatn"></p>
+    </div>
+  </div>
+
+  <div class="bildirishnoma" id="bildirishnoma" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/detail.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
